@@ -1,0 +1,9 @@
+{
+  "appId": "com.syncplay.app",
+  "appName": "Syncplay",
+  "webDir": "www",
+  "server": {
+    "url": "https://sync.karaokeplayer.workers.dev",
+    "cleartext": true
+  }
+}
